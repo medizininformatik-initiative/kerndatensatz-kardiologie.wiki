@@ -1,4 +1,4 @@
-# Medizininformatik Initiative - Kerndatensatz - Modul Kardio
+# Medizininformatik Initiative - Kerndatensatz - Modul Kardiologie
 
 ## Beschreibung des Informationsmodells
 

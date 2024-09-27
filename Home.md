@@ -19,4 +19,7 @@ Zugrunde liegende Profile im HL7 FHIR Format sind u.a. bestehende Profile aus de
 ### Codes:
 LOINC, SNOMED CT, Arzneimittel-Stoffkatalog-Nummer (ASK), ICD-10, OPS
 
-## [[Datensatzbeschreibung]]
+## Informationsmodell
+
+* [[Datensatzbeschreibung]]
+* [[UML]]

@@ -12,7 +12,7 @@ Kardiovaskuläre Erkrankungen stellen nach wie vor die häufigste Ursache für M
 
 Es bestehen Bezüge zu folgenden Basismodulen: Person, Falldaten, Diagnosen, Prozeduren, Laborbefund und Medikation. Außerdem bestehen Bezüge zu folgenden Erweiterungsmodulen: Intensivmedizin, Klinische Dokumentation und Bildgebung.
 
-### Bezüge zu zugrundeliegenden [[Profilen/Referenzen]]:
+### Bezüge zu [[zugrundeliegenden Profilen/Referenzen]]:
 
 Zugrunde liegende Profile im HL7 FHIR Format sind u.a. bestehende Profile aus den o.g. KDS Basis- und Erweiterungsmodulen, sowie aus ISiK und mio42.
 

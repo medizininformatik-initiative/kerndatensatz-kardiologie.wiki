@@ -1,4 +1,4 @@
-Nachfolgend eine Übersichtsliste inkl. Verlinkung relevanter Profile:
+Nachfolgend eine Übersichtsliste inkl. Verlinkung von bei der Erstellung berücksichtigter Profile:
 
 Spezialisierte Profile:
 - KBV MIOs: [Im Simplifier](https://simplifier.net/organization/kassenrztlichebundesvereinigungkbv/~projects)

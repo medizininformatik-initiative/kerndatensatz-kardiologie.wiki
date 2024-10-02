@@ -23,3 +23,4 @@ LOINC, SNOMED CT, Arzneimittel-Stoffkatalog-Nummer (ASK), ICD-10, OPS
 
 * [[Datensatzbeschreibung]]
 * [[UML]]
+* [[Abgleich Diagnose]]

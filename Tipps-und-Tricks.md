@@ -14,9 +14,9 @@ Falls über die im Sushi-Projekt enthaltene Konfigurationsdatei "sushi-config.ya
 ![image](https://github.com/user-attachments/assets/b4213394-de58-4e80-ace9-db5dc92e745e)
 
 ## Bei der Angabe eines Parent in einem .fsh-File muss der Profilname ("Profile") des Parent-Profils angegeben werden!
-Profile: MII_PR_Kardio_Patient  <-- Profilname
-Id: mii-pr-kardio-patient
-Parent: MII_PR_Person_Patient
+Profile: MII_PR_Kardio_Patient  <-- Profilname  
+Id: mii-pr-kardio-patient  
+Parent: MII_PR_Person_Patient  
 
 Den Profilnamen kann man u.a. in der 1. Zeile der Baumansicht in der [Profilübersicht](https://simplifier.net/MII-Basismodul-Person-2024/MII_PR_Person_Patient/~overview) eines Profils finden.
 

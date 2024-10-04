@@ -1,5 +1,7 @@
 # Diagnose
 
+> Weitere relevante Items/Diagnosen (wie bspw. Depression etc.) siehe https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/UML
+
 | Nr. | Datenitem | ICD-Code, ... | ... |
 | --- | --------- | -------- | --- |
 | 1 | Raucher? | | keine Diagnose, sondern wohl eigenes Profil zum Abbilden von Status, Packungsjahren etc. |

@@ -1,4 +1,3 @@
 # Klassendiagramm
 
-WIP
-![Datenmodell](https://github.com/user-attachments/assets/d8dc2191-06dd-479b-8323-111b0b3cbc0b)
+![Datenmodell](https://github.com/user-attachments/assets/b06c7c44-6e03-4caa-9809-742ac49d0c86)

@@ -1,8 +1,31 @@
 # Diagnose
 
-| | |
-|-|-|
-| | |
+| Nr. | Datenitem | ICD-Code | ... |
+| --- | --------- | -------- | --- |
+| 1 | Raucher? | | keine Diagnose, sondern wohl eigenes Profil zum Abbilden von Status, Packungsjahren etc. |
+| 2 | Arterielle Hypertonie (behandelt) | | |
+| 3 | Diabetes Mellitus | | Zusatzfragen aus Acribis, eigene Profil? |
+| 4 | Alkoholkonsum | | Zusatzangaben, eigene Profil? |
+| 5 | Zeit (Jahre) seit dem ersten kardio-vaskulären Event (KHK, cAVK, pAVK, BAA) | | Item das auf Basis von Diagnosen berechnet werden kann |
+| 6 | Koronare Herzerkrankung (KHK) | | |
+| 7 | Myokardinfarkt | | |
+| 8 | Herzinsuffizienz | | |
+| 9 | Erstdiagnose Herzinsuffizienz (nach Frage nach Herzinsuff) | | Datum zu 8. |
+| 10| Herzinsuffizienzstadium (NYHA-Klasse)/Dyspnoe (nach Erstdiagnose Herzinsuff-Frage) | | Stadium zu 8., Dyspnoe extra Item oder Angabe zu 8.? |
+| 11| Vorhofflimmern | | |
+| 12| pAVK | | |
+| 13| Embolischer Gefäßverschluss peripher (nicht-cerebral) | | 1. Ebene □ Ja □ Nein 2. Ebene □ TIA □ Stroke □ Amaurosis fugax □ Retinainfarkt  □ OP Carotiden 3. Ebene Datum [dd/mm/yyyy] |
+| 14| Schlaganfall (Gefäßverschluss) | | |
+| 15| TIA (Jahr)  (in Bezug auf Frage 30, wenn ja) | | = Datum zu 14.? |
+| 16| Hirnblutung | | |
+| 17| Aortenplaques | | |
+| 18| Bauchaortenaneurysma | | |
+| 19| Lungenarterienembolie (Jahr) | | |
+| 20| Stattgehabter Blutung oder Blutungsneigung | |  2. Ebene □ Nein, □ Ja, eines der folgenden (Hirnblutung, Bluttransfusion erhalten, starker Abfall des Bluteisenwertes, Krankenhausaufnahme aufgrund einer Blutung) |
+| 21| Chronische Niereninsuffizienz  | | |
+| 22| Chronische Lungenerkrankung  | | + Medikation |
+| 23| Chronische Leberinsuffizienz oder - zirrhose | | |
+| 24|  | | |
 
 ## Diskussion am 4.10.2024 
 zu Diagnose/Condition (mit oder ohne Asserter) vs Observation

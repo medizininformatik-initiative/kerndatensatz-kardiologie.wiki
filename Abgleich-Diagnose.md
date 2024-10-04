@@ -1,6 +1,6 @@
 # Diagnose
 
-| Nr. | Datenitem | ICD-Code | ... |
+| Nr. | Datenitem | ICD-Code, ... | ... |
 | --- | --------- | -------- | --- |
 | 1 | Raucher? | | keine Diagnose, sondern wohl eigenes Profil zum Abbilden von Status, Packungsjahren etc. |
 | 2 | Arterielle Hypertonie (behandelt) | | |
@@ -25,7 +25,8 @@
 | 21| Chronische Niereninsuffizienz  | | |
 | 22| Chronische Lungenerkrankung  | | + Medikation |
 | 23| Chronische Leberinsuffizienz oder - zirrhose | | |
-| 24|  | | |
+
+Übersicht über Datenitems basierend auf [Modul Kardiologie Datenitemliste im TMF-Sharepoint](https://tmfev.sharepoint.com/sites/tmf/mi-i/Taskforce%20Kerndatensatz/Forms/AllItems.aspx?FolderCTID=0x012000D312BC386D1A26438CBF0320272315D1&id=%2Fsites%2Ftmf%2Fmi-i%2FTaskforce%20Kerndatensatz%2F04_Erweiterungsmodule%2FModul_Kardiologie%2F03%20Datensatz&viewid=b90260c7-7e8b-44df-b193-adc6fb00fbe6)
 
 ## Diskussion am 4.10.2024 
 zu Diagnose/Condition (mit oder ohne Asserter) vs Observation

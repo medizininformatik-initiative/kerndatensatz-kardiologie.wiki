@@ -36,10 +36,10 @@ ATC-Liste: https://www.gelbe-liste.de/atc
 - Herkunft der Information relevant?   
   --> evtl. Elemente: informationSource, derivedFrom
 - Wie ist das Medikament sinnvoll anzugeben? MedReference oder Code..
-  - KDS MedicationStatement schreibt bereits vor, dass entwender PZN, ATCde oder ATCen vorhanden sein soll. Grenzen wir das weiter ein? 
+  - [KDS MedicationStatement](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0/files/2114321) schreibt bereits vor, dass entwender PZN, ATCde oder ATCen vorhanden sein soll. Grenzen wir das weiter ein? 
   - Ein Preferred oder Example ValueSet ist nicht ohne weiteres hinterlegtbar, da bereits ATC als required hinterlegt ist.
 - Es wäre möglich für die MedicationReference das Medication-Profil weiter zu spezifizieren. 
-  - MedicationReference statt Code zulassen?
+  - [Medication](https://simplifier.net/packages/hl7.fhir.r4.core/4.0.1/files/82423)-Reference statt Code zulassen?
 
 ## Profil
 Aktueller Stand unser Kardio-Diagnose:

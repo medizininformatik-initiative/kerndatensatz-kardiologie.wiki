@@ -7,7 +7,7 @@ ATC-Liste: https://www.gelbe-liste.de/atc
 Übersicht über Datenitems basierend auf [Modul Kardiologie Datenitemliste im TMF-Sharepoint](https://tmfev.sharepoint.com/sites/tmf/mi-i/Taskforce%20Kerndatensatz/Forms/AllItems.aspx?FolderCTID=0x012000D312BC386D1A26438CBF0320272315D1&id=%2Fsites%2Ftmf%2Fmi-i%2FTaskforce%20Kerndatensatz%2F04_Erweiterungsmodule%2FModul_Kardiologie%2F03%20Datensatz&viewid=b90260c7-7e8b-44df-b193-adc6fb00fbe6)
 
 ## Diskussion 
-TOP1:
+### TOP1:
 - Detailgrad der ATC-Codes
     - Lassen sich Oberkategorien anlegen? 
         - Grundsätzlich ja, evtl. in einzelnen Fällen nicht passend
@@ -15,7 +15,7 @@ TOP1:
         - Dasselbe Medikament kann teils mehrere ATC Codes haben -> Prüfung der Liste durch Ärzte*
     > Versuchen in Fsh mit Include/Filter importieren (hierarchisches Codesystem)
 
-TOP2:
+### TOP2:
 Unsere Frage ist, nimmt der Patient x Medikament:
 MedicationStatement geeignet?
 - Diskussion inwiefern und wie man es sinnvoll einschränken müsste, ohne Implementierbarkeitsprobleme zu erzeugen. 
@@ -25,7 +25,7 @@ Alternativvorschlag (FE):
     - ValueSet zur Verfügung stellen, die helfen, das Feld zu befüllen
     - Mapping von PZN,Hausliste,ATC o.ä. auf Observation-Eintrag
 
-TOP3 Generelle Erkenntnis: 
+### TOP3 Generelle Erkenntnis: 
 Ähnlich wie bei Diagnose ist die Frage, ob wir wirklich eine Diagnose haben oder eine Observation!
 Hier ist die Frage, ob wir eine verordnetes Medikament haben oder die Angabe/Observation, dass ein Patient das Medikament erhält
 

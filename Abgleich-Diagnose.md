@@ -60,6 +60,8 @@ Einzelne Attribute:
 Fragen:
 - Value-Feld und component nutzen oder bei komplexeren konzepten nur component?
 - Kein Performer/Asserter, dafür derivedFrom, encounter oder method. Dort "Fragebogen" oder Anamnese eintragen? 
+- Was spricht gegen Erfassung als Condition?
+  - confirmation-Status angelegter Diagnosen im System wird bei Suche oft ignoriert
 
 ## Profil
 Aktueller Stand unser Kardio-Diagnose:

@@ -40,7 +40,7 @@ Ziel: Angabe aus Anamnesefragebogen wie ACE-Hemmer ja/nein in einer FHIR-Ressour
 - MedicationStatement eignet sich für unser Ziel:
   - Code --> ATC-ValueSet
   - informationSource
-  - Date
+  - Date -> aktuelles Datum des Ausfüllens des Anamnesefragebogens
 
 ## Profil
 Aktueller Stand unser Kardio-Diagnose:

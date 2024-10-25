@@ -34,6 +34,14 @@ Standorte haben bspw. KDS MedicationStatement und KDS Diagnose bereits implement
 
 TODO: Zum nächsten Mal Observation anschauen!
 
+## Diskussion vom 25.10.2024
+Ziel: Angabe aus Anamnesefragebogen wie ACE-Hemmer ja/nein in einer FHIR-Ressource abzubilden.
+
+- MedicationStatement eignet sich für unser Ziel:
+  - Code --> ATC-ValueSet
+  - informationSource
+  - Date
+
 ## Profil
 Aktueller Stand unser Kardio-Diagnose:
 https://simplifier.net/mii-erweiterungsmodul-kardiologie/mii_pr_kardio_medicationstatement

@@ -46,6 +46,21 @@ zu Diagnose/Condition (mit oder ohne Asserter) vs Observation
   - --> Nachfrage bei MII KDS Modul Diagnose-Gruppe?  --> Julian Saß ist Ansprechpartner für das KDS-Modul Diagnose: [julian.sass@bih-charite.de](mailto:julian.sass@bih-charite.de)  
 - --> Nachfrage bei FDPG-Verantwortlichen --> Derzeit wird bei Abfragen von Diagnosen die Sicherheit bzw. Quelle/Asserter oft nicht abgefragt. Das wäre in Zukunft aber notwendig.  
 
+## Diskussion am 25.10.2024 
+- Generisches Observation-Profil für Diagnosen möglich
+
+Beispiele sind Rauchen (Status, Menge, ..), Vorhofflimmern (Ja/Nein, Art) oder Alkoholkonsum (Ja/Nein, Menge)
+
+Einzelne Attribute:
+- Code --> Observation.code
+- Wert/Valueset --> Observation.value[x] oder als Observation.component
+- Weitere Angaben --> Observation.component
+- Zeitraum/Datum --> Observation.effective
+
+Fragen:
+- Value-Feld und component nutzen oder bei komplexeren konzepten nur component?
+- Kein Performer/Asserter, dafür derivedFrom, encounter oder method. Dort "Fragebogen" oder Anamnese eintragen? 
+
 ## Profil
 Aktueller Stand unser Kardio-Diagnose:
 https://simplifier.net/mii-erweiterungsmodul-kardiologie/mii_pr_kardio_diagnose

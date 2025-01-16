@@ -1,6 +1,6 @@
 # Medizininformatik Initiative - Kerndatensatz - Modul Kardiologie
 
-## Beschreibung des Informationsmodells
+## Beschreibung des Informationsmodells für das Kerndatensatz- Erweiterungsmodul Kardiologie der Medizininformatik-Initiative
 
 Das Kerndatensatz-Erweiterungsmodul Kardiologie ist Teil des Kerndatensatzes (KDS) der Medizininformatik-Initiative (MII).
 
@@ -17,7 +17,8 @@ Es bestehen Bezüge zu folgenden Basismodulen: Person, Falldaten, Diagnosen, Pro
 Zugrunde liegende Profile im HL7 FHIR Format sind u.a. bestehende Profile aus den o.g. KDS Basis- und Erweiterungsmodulen, sowie aus ISiK und mio42.
 
 ### Codes:
-LOINC, SNOMED CT, Arzneimittel-Stoffkatalog-Nummer (ASK), ICD-10, OPS
+
+LOINC, SNOMED CT, ATC, ICD-10 GM, OPS
 
 ## Informationsmodell
 

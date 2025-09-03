@@ -10,7 +10,7 @@
 
 ## Kernscore-Items
 
-![Kernscores](https://github.com/user-attachments/assets/6e02b7e4-ff9f-4e9d-81d7-99c08f4eafe8)
+![Kernscores](https://github.com/user-attachments/assets/a9bb8738-95f6-412d-8002-1f04da49e41b)
 
 ## Visual Paradigm Datei
 

@@ -12,7 +12,7 @@ Als Einstiegspunkt und erste Übersicht für die DIZe existiert diese Wiki-Seite
 Des Weiteren ist ein Mapping von Acribis Kernscore-Items auf die FHIR-Profile sowie einige Hinweise zur Kodierung in der Mapping-Hilfe-Tabelle zu finden:
 - [ACRIBiS_FHIR-KernscoresV4.1.1.2_Mapping.xlsx at main · medizininformatik-initiative/kerndatensatz-kardiologie](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/blob/main/ACRIBiS_FHIR-KernscoresV4.1.1.2_Mapping.xlsx)  
 
-> Bitte beachten: Auf Basis der in der Mapping-Hilfe angegebenen Codes und der FHIR-Profile sollten keine Anpassungen lokal in Primärsystemen o.ä. etablierter Kodierungen vorgenommen werden (bspw. LOINC-Codes aufeinander mappen - außer man weiß genau was man tut.)
+> Bitte beachten: Auf Basis der in der Mapping-Hilfe angegebenen Codes und der FHIR-Profile sollten keine Anpassungen lokal in Primärsystemen o.ä. etablierter Kodierungen vorgenommen werden (bspw. LOINC-Codes aufeinander mappen - außer man weiß genau was man tut). Die Kodierungen wurden, unterstützt mit ärztlicher Expertise gesammelt, um als Hilfe bei der Suche vorhandener Daten zu dienen oder beim Anlegen neuer Acribis-Ressourcen die Einträge standortübergreifend zu harmonisieren.
 
 Weitere Links:
 

@@ -22,6 +22,5 @@ LOINC, SNOMED CT, ATC, ICD-10 GM, OPS, MDC
 
 ## Informationsmodell
 
-* [[Datensatzbeschreibung]]
 * [[UML]]
 * [[Abgleich Diagnose]]

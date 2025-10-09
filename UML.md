@@ -1,16 +1,8 @@
 # Klassendiagramm
 
-## Vollständig
+## Kernscore-Items + EKGs
 
-![Datenmodell](https://github.com/user-attachments/assets/37c169a1-c906-40ab-bf22-d7c8fd6cbd0c)
-
-## Vereinfacht
-
-![Vereinfacht](https://github.com/user-attachments/assets/796c12f6-a598-46f9-830c-eafa567fbdb2)
-
-## Kernscore-Items
-
-![Kernscores](https://github.com/user-attachments/assets/a9bb8738-95f6-412d-8002-1f04da49e41b)
+![Kernscores](https://github.com/user-attachments/assets/07e94073-7ec0-472f-8dac-68fb68771eca)
 
 ## Visual Paradigm Datei
 

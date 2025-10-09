@@ -12,7 +12,7 @@ Als Einstiegspunkt und erste Übersicht für die DIZe existiert diese Wiki-Seite
 Des Weiteren ist ein Mapping von Acribis Kernscore-Items auf die FHIR-Profile sowie einige Hinweise zur Kodierung in der Mapping-Hilfe-Tabelle zu finden:
 - [ACRIBiS_FHIR-KernscoresV4.1.1.2_Mapping.xlsx at main · medizininformatik-initiative/kerndatensatz-kardiologie](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/blob/main/ACRIBiS_FHIR-KernscoresV4.1.1.2_Mapping.xlsx)  
 
-> Bitte beachten: Auf Basis der in der Mapping-Hilfe angegebenen Codes und der FHIR-Profile sollten keine Anpassungen lokal in Primärsystemen o.ä. etablierter Kodierungen vorgenommen werden (bspw. LOINC-Codes aufeinander mappen - außer man weiß genau was man tut). Die Kodierungen wurden, unterstützt mit ärztlicher Expertise gesammelt, um als Hilfe bei der Suche vorhandener Daten zu dienen oder beim Anlegen neuer Acribis-Ressourcen die Einträge standortübergreifend zu harmonisieren.
+> Bitte beachten: Auf Basis der in der Mapping-Hilfe angegebenen Codes und der FHIR-Profile sollten keine Anpassungen lokal in Primärsystemen o.ä. etablierter Kodierungen vorgenommen werden (bspw. LOINC-Codes aufeinander mappen - außer man weiß genau was man tut). Die Kodierungen wurden (unterstützt mit ärztlicher Expertise) ausgewählt und gesammelt, um als Hilfe bei der Suche vorhandener Daten zu dienen oder beim Anlegen neuer Acribis-Ressourcen die Einträge standortübergreifend zu harmonisieren (siehe [Kontext](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Mapping%E2%80%90Hilfe/_edit#kontext---datenausleitung-f%C3%BCr--die-acribis-studie)).
 
 Weitere Links:
 
@@ -20,7 +20,7 @@ Weitere Links:
 
 - [KDS Kardiologie Projekt auf Github](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/tree/main)
 
-Kontext - Datenausleitung für  die Acribis-Studie
+## Kontext - Datenausleitung für  die Acribis-Studie
 Die für die Acribis-Studie auszuleitenden Datenitems zu den Acribis Kernscores werden, als Teil des MII Kerndatensatzes, in HL7 FHIR profiliert. Die Profilierung erfolgt, getrieben aus Acribis heraus, im MII KDS Erweiterungsmodul “Kardiologie“. Die Implementierung in den DIZen erfolgt im Rahmen von Acribis bereits vor KDS-Ballotierung, in sogenannter “Alpha-Version”.
 
 Die Alpha-Version des Moduls ist noch nicht in einem Implementation Guide beschrieben! Als Hilfe für das Mappen der vorliegenden Daten auf die für die Auswertung/Analyse angedachten FHIR-Profile ist unten auf dieser Seite eine tabellarische Übersicht (“FHIR-Mapping”) auf die entstehenden Profile verfügbar.

@@ -44,6 +44,6 @@ Unterschiedliche Herangehensweisen in den DIZen:
 - Profile zu PRO Fragebögen `(Stand: in Arbeit/Ballotierung 2026er Version läuft, im Modul PRO)`
   - Fragebögen: 
     - EQ5D5L
-    - PROMIS
+    - PROMIS-29
 - Profile zu EKG Metadaten `Stand (bald durch Acribis-Beteiligte in Arbeit)`
   - werden ab Q4/25 erarbeitet

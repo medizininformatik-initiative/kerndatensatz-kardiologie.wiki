@@ -4,6 +4,8 @@
 
 Das Kerndatensatz-Erweiterungsmodul Kardiologie ist Teil des Kerndatensatzes (KDS) der Medizininformatik-Initiative (MII).
 
+Weitere Hinweise und Hilfen siehe [Acribis-Readme](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/blob/main/Acribis-Studie-README.md) und [Mapping-Hilfe](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Mapping%E2%80%90Hilfe).
+
 ### Beschreibung des Moduls:
 
 Kardiovaskuläre Erkrankungen stellen nach wie vor die häufigste Ursache für Morbidität und Mortalität weltweit dar. Die kardiovaskuläre Medizin hat sich im Vergleich zu anderen medizinischen Disziplinen durch eine Vielzahl von Innovationen in Diagnostik und Therapie in den letzten 30 Jahren besonders stark weiterentwickelt. Die Häufigkeit, mit der kardiovaskuläre Erkrankungen in der Allgemeinbevölkerung, und damit auch bei Krankenhauspatienten, auftreten, sowie die zunehmende Multimodalität fortschrittlicher Diagnostik haben wiederum dazu geführt, dass eine große Menge an Daten in diesem Zusammenhang generiert wird. Die Breite der erhebbaren Daten, der hohe Stellenwert des Anamnesegesprächs und gleichzeitig die Vielfältigkeit der diagnostischen und therapeutischen Verfahren sollen in diesem Modul abgebildet werden. Grundlage hierfür soll der im Rahmen von ACRIBiS entwickelte erweiterte kardiologische Kerndatensatz sein.
@@ -16,6 +18,8 @@ Es bestehen Bezüge zu folgenden Basismodulen: Person, Falldaten, Diagnosen, Pro
 
 Zugrunde liegende Profile im HL7 FHIR Format sind u.a. bestehende Profile aus den o.g. KDS Basis- und Erweiterungsmodulen, sowie aus ISiK und mio42.
 
+* [Initiale Abgleiche mit bestehenden Profilen](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Initiale-Sichtung-bestehender-Profile)
+
 ### Codes:
 
 LOINC, SNOMED CT, ATC, ICD-10 GM, OPS, MDC
@@ -23,4 +27,3 @@ LOINC, SNOMED CT, ATC, ICD-10 GM, OPS, MDC
 ## Informationsmodell
 
 * [[UML]]
-* [[Abgleich Diagnose]]

@@ -38,11 +38,13 @@ Den Profilnamen kann man u.a. in der 1. Zeile der Baumansicht in der [Profilübe
     - `fhir inflate --package de.medizininformatikinitiative.kerndatensatz.person@2024.0.0 --snapshot --expand --force`
 
 ## Fehlermeldung "XY is missing a snapshot"
-Variante 1:
+Variante 1:  
 e.g. `fhir install de.gematik.isik@5.1.0`
-Variante 2:
+Variante 2:  
 - Go to ~/.fhir/packages and inflate the necessary package
 - e.g. `fhir inflate --package de.medizininformatikinitiative.kerndatensatz.person@2024.0.0 --snapshot --expand --force`
+
+> If you have problems downloading or inflating, consider updating Firely.FHIR (see https://simplifier.net/downloads/firely-terminal)
 
 ## Weitere Notizen und Hinweise
 --> https://pad.gwdg.de/iz494uQMQ_GUqlc_giD1fA

@@ -37,5 +37,9 @@ Den Profilnamen kann man u.a. in der 1. Zeile der Baumansicht in der [Profilübe
 - Terminal Befehl für bereits installierte Packages: 
     - `fhir inflate --package de.medizininformatikinitiative.kerndatensatz.person@2024.0.0 --snapshot --expand --force`
 
+## Fehlermeldung "XY is missing a snapshot"
+- Go to ~/.fhir/packages and inflate the necessary package
+- e.g. `fhir inflate --package de.medizininformatikinitiative.kerndatensatz.person@2024.0.0 --snapshot --expand --force`
+
 ## Weitere Notizen und Hinweise
 --> https://pad.gwdg.de/iz494uQMQ_GUqlc_giD1fA

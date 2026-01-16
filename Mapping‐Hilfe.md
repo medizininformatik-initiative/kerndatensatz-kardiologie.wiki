@@ -9,6 +9,18 @@ Eine kurze Anleitung zur Nutzung findet sich weiter unten auf dieser Wiki-Seite.
 --> Bitte: Fragen und Feedback im [MII-ZULIP-Chat des Kardio Moduls](https://mii.zulipchat.com/#narrow/channel/505571-MII-KDS-Kardio) stellen!
 ***
 
+## Kurze Anleitung zur Nutzung der Mapping-Hilfe: 
+Die Spalte B listet die im Acribis-Kernscores-Datensatz vorkommenden Parameter auf. Spalte M, N, O ordnen den Parameter jeweils zu verwendende FHIR-Profile, Datenelemente und Hinweise zu.
+
+Unterschiedliche Herangehensweisen in den DIZen:
+
+### Möglichkeit 1 - DIZ hat ausgefüllte Acribis-Anamnese-Fragebögen vorliegen und will die Daten in die FHIR-Profile bekommen:
+  - → Nutzung der Mapping-Hilfe insbesondere Spalten K, L.
+  - → Spalte L bildet SNOMED Codes ab, die verwendet werden können um im FHIR Profil zu bezeichnen, um was es sich beim im Profil angegebenen Wert handelt - ohne vom Fragebogen auf einen ICD-Code zu mappen und so den Eindruck zu erwecken die Diagnose wäre im eigenen Primärsystem vorhanden und so kodiert worden.
+### Möglichkeit 2 - DIZ sucht zu eingeschlossenen Patenten die Angaben zu den Parametern in Acribis in den Routinedaten und will dann damit die FHIR-Profile befüllen. 
+Hierfür insbesondere Spalte I, J für die zu suchenden Codes beachten - die aufgelisteten Codes sind Beispiele und die Auflistung wahrscheinlich nicht vollständig!
+  - → Spalte I führt verschiedene Codes auf die verwendet werden können, um im System nach den zum Parameter gehörigen dokumentierten Angaben zum eingeschlossenen Patienten zu suchen.
+
 ## Datenausleitung für  die Acribis-Studie
 Die für die Acribis-Studie auszuleitenden Datenitems der Acribis Kernscores werden in HL7 FHIR profiliert. Die Profilierung erfolgt, getrieben aus Acribis heraus, im MII KDS Erweiterungsmodul “Kardiologie“. Die Implementierung in den DIZen erfolgt im Rahmen von Acribis bereits vor KDS-Ballotierung, in sogenannter “Alpha-Version”.
 
@@ -27,18 +39,6 @@ Abbildung einer möglichen Datenausleitung:
   - PROMIS-29
 - Profile zu EKG Metadaten `Stand (bald durch Acribis-Beteiligte in Arbeit)`
   - EKG-Untergruppe muss sich finden; Sollten ab Q4/25 erarbeitet werden.
-
-## Kurze Anleitung zur Nutzung der Mapping-Hilfe: 
-Die Spalte B listet die im Acribis-Kernscores-Datensatz vorkommenden Parameter auf. Spalte M, N, O ordnen den Parameter jeweils zu verwendende FHIR-Profile, Datenelemente und Hinweise zu.
-
-Unterschiedliche Herangehensweisen in den DIZen:
-
-### Möglichkeit 1 - DIZ hat ausgefüllte Acribis-Anamnese-Fragebögen vorliegen und will die Daten in die FHIR-Profile bekommen:
-  - → Nutzung der Mapping-Hilfe insbesondere Spalten K, L.
-  - → Spalte L bildet SNOMED Codes ab, die verwendet werden können um im FHIR Profil zu bezeichnen, um was es sich beim im Profil angegebenen Wert handelt - ohne vom Fragebogen auf einen ICD-Code zu mappen und so den Eindruck zu erwecken die Diagnose wäre im eigenen Primärsystem vorhanden und so kodiert worden.
-### Möglichkeit 2 - DIZ sucht zu eingeschlossenen Patenten die Angaben zu den Parametern in Acribis in den Routinedaten und will dann damit die FHIR-Profile befüllen. 
-Hierfür insbesondere Spalte I, J für die zu suchenden Codes beachten - die aufgelisteten Codes sind Beispiele und die Auflistung wahrscheinlich nicht vollständig!
-  - → Spalte I führt verschiedene Codes auf die verwendet werden können, um im System nach den zum Parameter gehörigen dokumentierten Angaben zum eingeschlossenen Patienten zu suchen.
 
 ## Weitere Links:
 

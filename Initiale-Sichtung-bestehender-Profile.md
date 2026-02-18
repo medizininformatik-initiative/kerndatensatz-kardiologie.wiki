@@ -92,7 +92,7 @@ https://simplifier.net/mii-erweiterungsmodul-kardiologie/mii_pr_kardio_medicatio
 | 17| Aortenplaques | | |
 | 18| Bauchaortenaneurysma | | |
 | 19| Lungenarterienembolie (Jahr) | | |
-| 20| Stattgehabter Blutung oder Blutungsneigung | |  2. Ebene □ Nein, □ Ja, eines der folgenden (Hirnblutung, Bluttransfusion erhalten, starker Abfall des Bluteisenwertes, Krankenhausaufnahme aufgrund einer Blutung) |
+| 20| Stattgehabte Blutung oder Blutungsneigung | |  2. Ebene □ Nein, □ Ja, eines der folgenden (Hirnblutung, Bluttransfusion erhalten, starker Abfall des Bluteisenwertes, Krankenhausaufnahme aufgrund einer Blutung) |
 | 21| Chronische Niereninsuffizienz  | | |
 | 22| Chronische Lungenerkrankung  | | + Medikation |
 | 23| Chronische Leberinsuffizienz oder - zirrhose | | |

@@ -6,7 +6,7 @@ Als Einstiegspunkt für die DIZe existiert die [Acribis-README]((https://github.
 
 Eine kurze Anleitung zur Nutzung findet sich weiter unten auf dieser Wiki-Seite.
 
---> Bitte: Fragen und Feedback im [MII-ZULIP-Chat des Kardio Moduls](https://mii.zulipchat.com/#narrow/channel/505571-MII-KDS-Kardio) stellen!
+--> Fragen und Feedback im [MII-ZULIP-Chat des Kardio Moduls](https://mii.zulipchat.com/#narrow/channel/505571-MII-KDS-Kardio)!
 ***
 
 ## Kurze Anleitung zur Nutzung der Mapping-Hilfe: 

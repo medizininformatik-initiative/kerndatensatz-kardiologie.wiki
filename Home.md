@@ -1,10 +1,8 @@
 # Medizininformatik Initiative - Kerndatensatz - Modul Kardiologie
 
-## Beschreibung des Informationsmodells für das Kerndatensatz- Erweiterungsmodul Kardiologie der Medizininformatik-Initiative
+> Das Kerndatensatz-Erweiterungsmodul Kardiologie ist Teil des Kerndatensatzes (KDS) der Medizininformatik-Initiative (MII).
 
-Das Kerndatensatz-Erweiterungsmodul Kardiologie ist Teil des Kerndatensatzes (KDS) der Medizininformatik-Initiative (MII).
-
-Weitere Hinweise und Hilfen siehe [Acribis-Readme](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/blob/main/Acribis-Studie-README.md) und [Mapping-Hilfe](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Mapping%E2%80%90Hilfe).
+Hinweise und Hilfen siehe [Acribis-Readme](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/blob/main/Acribis-Studie-README.md) und [Mapping-Hilfe](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Mapping%E2%80%90Hilfe) sowie [Kurz-FAQ](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Kurz%E2%80%90FAQ).
 
 ### Beschreibung des Moduls:
 
@@ -20,10 +18,13 @@ Zugrunde liegende Profile im HL7 FHIR Format sind u.a. bestehende Profile aus de
 
 * [Initiale Abgleiche mit bestehenden Profilen](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Initiale-Sichtung-bestehender-Profile)
 
-### Codes:
-
-LOINC, SNOMED CT, ATC, ICD-10 GM, OPS, MDC
+### Verwendung von Codes aus:
+* LOINC
+* SNOMED CT
+* ATC
+* ICD-10 GM, 
+* OPS
+* MDC
 
 ## Informationsmodell
-
 * [[UML]]

@@ -1,4 +1,3 @@
-# Übersicht zur Profilnutzung für die Acribis-Studie
 Für das Modul Kardiologie wurden Umsetzungsstufen definiert, um eine iterative Implementation sowie die Priorisierung bei Umsetzung des neuen Moduls in den DIZen zu erleichtern.  
 - Stufe 1: Prototypische Umsetzung der notwendigen Profile für die Datenitems der ACRIBiS-Studie  
 - Stufe 2: Integration weiterer Vorarbeiten (vollständiger Datensatz aus ACRIBiS, HiGHmed Use Case Cardio, CAEHR, weitere Vorarbeiten)  

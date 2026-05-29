@@ -3,7 +3,7 @@ Als Einstiegspunkt für die DIZe existiert die [Acribis-README](https://github.c
 
 Ein Mapping von Acribis Kernscore-Items auf FHIR-Profile sowie Hinweise zur Kodierung sind in der Mapping-Hilfe-Tabelle dokumentiert:
 
-[Link zur MAPPING-TABELLE im Repo](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/blob/main/ACRIBiS_FHIR-KernscoresV4.1.1.2_Mapping.xlsx)
+[Link zur MAPPING-TABELLE im Repo](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/blob/main/Mapping_ACRIBiSKernscoresV4.1.1.2_to_FHIR_alpha2.xlsx)
 
 ### Wozu dient die vorliegende Kodierung?
 Die bereitgestellten Codes haben ausschließlich zwei Aufgaben:

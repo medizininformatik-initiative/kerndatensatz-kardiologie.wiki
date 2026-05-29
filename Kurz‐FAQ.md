@@ -1,4 +1,3 @@
-## FAQ 
 Die FAQ sammeln die während des Anlaufs der Nutzung aufgekommen Fragen zu den Profilen.
 
 Fragen stellen: [MII ZULIP-Chat](https://mii.zulipchat.com/#narrow/channel/505571-MII-KDS-Kardio/topic/Kanalereignisse/with/520042531)

@@ -2,7 +2,7 @@
 
 > Das Kerndatensatz-Erweiterungsmodul Kardiologie ist Teil des Kerndatensatzes (KDS) der Medizininformatik-Initiative (MII).
 
-Hinweise und Hilfen siehe [Acribis-Readme](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/blob/main/Acribis-Studie-README.md) und [Mapping-Hilfe](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Mapping%E2%80%90Hilfe) sowie [Kurz-FAQ](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Kurz%E2%80%90FAQ).
+Hinweise und Hilfen siehe [Acribis-Readme](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/%C3%9Cbersicht-zur-Profilnutzung-f%C3%BCr-die-Acribis%E2%80%90Studie) und [Mapping-Hilfe](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Mapping%E2%80%90Hilfe) sowie [Kurz-FAQ](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Kurz%E2%80%90FAQ).
 
 ### Beschreibung des Moduls:
 

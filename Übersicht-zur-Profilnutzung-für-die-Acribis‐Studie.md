@@ -9,11 +9,10 @@ Für das Modul Kardiologie wurden Umsetzungsstufen definiert, um eine iterative 
 - Erstes [Alpha-Profile-Package](https://simplifier.net/MII-Erweiterungsmodul-Kardiologie/~releases) (10/2025)
 - Testen in den DIZ / bei Bedarf Überarbeitung und Ergänzung der Profile (10/25 - Q3/26)
 - Drittes Alpha-Profile-Package (06/26)
-- Einsatz in beteiligten DIZen      (Q3/26 / Q4/26)
+- Einsatz in beteiligten DIZen     (Q3/26 / Q4/26)
 - Datenausleitung aus DIZ     (?)
 
-> Eine Mapping-Tabelle von AcribisDS_V4.1.1.2 auf FHIR-Profile und -Items befindet sich in Erarbeitung (Stand: 09.04.2026).
-> Die aktuelle [Mapping-Hilfe-Tabelle ist im Github-Wiki](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Mapping%E2%80%90Hilfe) verfügbar.
+> Eine[Mapping-Hilfe-Tabelle](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/Mapping%E2%80%90Hilfe) ist im Repo verfügbar und im Wiki verlinkt.
 
 ---
 

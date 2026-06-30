@@ -50,7 +50,7 @@ Die Profilierung orientiert sich am Acribis-Datensatz "ACRIBiS_KardioVaskularDS_
 | Profilname                                                                                                                             | Beschreibung                                 |
 |----------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------|
 | [Person Patient](https://simplifier.net/mii-basismodul-person-2024/mii_pr_person_patient)                                              | Bildet Alter/Geburtsdatum und Geschlecht ab. |
-| [ICU Arterieller Blutdruck](https://simplifier.net/medizininformatikinitiative-modul-intensivmedizin/mii_pr_icu_arterieller_blutdruck) | Bildet den Blutdruck ab.                     |
+| [ICU Arterieller Blutdruck](https://simplifier.net/medizininformatikinitiative-modul-intensivmedizin/mii_pr_icu_muv_arterieller_blutdruck) | Bildet den Blutdruck ab.                     |
 | [Labor Laboruntersuchung](https://simplifier.net/mii-basismodul-labor-2025/mii_pr_labor_laboruntersuchung)                             | Bildet jegliche Laborwerte ab.               |
 | [Medikation MedicationStatement](https://simplifier.net/mii-basismodul-medikation-2024/mii_pr_medikation_medicationstatement)          | Bildet jegliche Medikationseinträge ab.      |
 | [Studie_MII PR Studie Proband](https://simplifier.net/medizininformatik-initiative-modul-studien/mii_pr_studie_proband) oder           | Bildet Probanden ab. Referenz auf ResearchStudy, Patient und Consent. |

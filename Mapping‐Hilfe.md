@@ -1,5 +1,4 @@
 ## Mapping-Hilfe(n)
-Als Einstiegspunkt für die DIZe existiert die [Acribis-README](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/blob/main/Acribis-Studie-README.md). Fragen und Feedback via [MII-ZULIP-Chat](https://mii.zulipchat.com/#narrow/channel/505571-MII-KDS-Kardio).
 
 Ein Mapping von Acribis Kernscore-Items auf FHIR-Profile sowie Hinweise zur Kodierung sind in der Mapping-Hilfe-Tabelle dokumentiert:
 
@@ -11,6 +10,8 @@ Die bereitgestellten Codes haben ausschließlich zwei Aufgaben:
 1. Suchhilfe: Sie dienen als Unterstützung, um bereits vorhandene Daten in den eigenen Systemen schneller und gezielter zu finden.
 
 2. Harmonisierung: Sie helfen dabei, beim Anlegen neuer Ressourcen die Einträge über alle Standorte hinweg einheitlich (harmonisiert) zu gestalten.
+
+Als Einstiegspunkt für die DIZe existiert die [Acribis-README](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/blob/main/Acribis-Studie-README.md). Fragen und Feedback via [MII-ZULIP-Chat](https://mii.zulipchat.com/#narrow/channel/505571-MII-KDS-Kardio).
 
 ---
 ## Kurze Anleitung zur Nutzung der Mapping-Hilfe

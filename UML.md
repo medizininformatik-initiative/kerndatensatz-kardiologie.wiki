@@ -1,9 +1,5 @@
-# Klassendiagramm
+# Informationsmodell
 
-## Kernscore-Items + EKGs
+## UML-Diagramm
 
-![Kernscores](https://github.com/user-attachments/assets/07e94073-7ec0-472f-8dac-68fb68771eca)
-
-## Visual Paradigm Datei
-
-[KDS Kardiologie.vpp](files/KDS_Kardiologie.vpp "VPP Datei")
+<img width="4315" height="943" alt="Klassendiagramm" src="https://github.com/user-attachments/assets/70d02b17-151d-42ee-b349-4bf9bb05f2e6" />

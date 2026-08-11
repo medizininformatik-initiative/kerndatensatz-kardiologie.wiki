@@ -6,6 +6,6 @@
 
 ### Dateien
 
-[UML.svg](files/UML.svg "Vektorgrafik")
-[UML.png](files/UML.png "PNG")
-[UML.puml](files/UML.puml "PlantUML-Datei")
+* [UML.svg](files/UML.svg "Vektorgrafik")
+* [UML.png](files/UML.png "PNG")
+* [UML.puml](files/UML.puml "PlantUML-Datei")

@@ -38,8 +38,11 @@ Den Profilnamen kann man u.a. in der 1. Zeile der Baumansicht in der [Profilübe
     - `fhir inflate --package de.medizininformatikinitiative.kerndatensatz.person@2024.0.0 --snapshot --expand --force`
 
 ## Fehlermeldung "XY is missing a snapshot"
+Variante 0:
+`fhir inflate-cache`
 Variante 1:  
-e.g. `fhir install de.gematik.isik@5.1.0`  
+`rm -r ~/.fhir/packages/de.gematik.isik#5.1.3`
+`fhir install de.gematik.isik@5.1.3`  
 Variante 2:  
 - Go to ~/.fhir/packages and inflate the necessary package
 - e.g. `fhir inflate --package de.medizininformatikinitiative.kerndatensatz.person@2024.0.0 --snapshot --expand --force`
@@ -47,6 +50,3 @@ Variante 3:
 - Oftmals sind die veröffentlichten Pakete einfach unvollständig oder kaputt oder referenzieren Versionen die es nie gab, wie r4-core@4.0.0. Einfachste Lösung ist dann auf Simplifier das Package (mit Snapshots) manuell herunterzuladen und in ~/.fhir/packages/ in den zugehörigen Ordner zu entpacken.
 
 > If you have problems downloading or inflating, consider updating Firely.FHIR (see https://simplifier.net/downloads/firely-terminal)
-
-## Weitere Notizen und Hinweise
---> https://pad.gwdg.de/iz494uQMQ_GUqlc_giD1fA

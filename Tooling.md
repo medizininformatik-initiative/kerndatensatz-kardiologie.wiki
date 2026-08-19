@@ -38,10 +38,10 @@ Den Profilnamen kann man u.a. in der 1. Zeile der Baumansicht in der [Profilübe
     - `fhir inflate --package de.medizininformatikinitiative.kerndatensatz.person@2024.0.0 --snapshot --expand --force`
 
 ## Fehlermeldung "XY is missing a snapshot"
-Variante 0:
-`fhir inflate-cache`
+Variante 0:  
+`fhir inflate-cache`  
 Variante 1:  
-`rm -r ~/.fhir/packages/de.gematik.isik#5.1.3`
+`rm -r ~/.fhir/packages/de.gematik.isik#5.1.3`  
 `fhir install de.gematik.isik@5.1.3`  
 Variante 2:  
 - Go to ~/.fhir/packages and inflate the necessary package

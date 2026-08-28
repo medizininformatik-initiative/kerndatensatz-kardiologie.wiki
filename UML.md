@@ -2,7 +2,7 @@
 
 ## UML-Diagramm
 
-![UML-Klassendiagramm-Informationsmodell-KDS-Modul-Kardiologie](/files/UML.svg)
+<img alt="UML" src="https://github.com/user-attachments/assets/e55dd37c-9ccf-4054-8748-100ada4439c9" />
 
 ### Dateien
 

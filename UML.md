@@ -2,7 +2,7 @@
 
 ## UML-Diagramm
 
-<img alt="UML" src="https://github.com/user-attachments/assets/e55dd37c-9ccf-4054-8748-100ada4439c9" />
+<img alt="UML" src="files/UML.svg" />
 
 ### Dateien
 
